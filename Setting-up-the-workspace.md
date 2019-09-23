@@ -2,10 +2,15 @@ This page contains details for setting up the necessary environment for the PC w
 
 # Setting up the PC
 
+## Setting up ROS for the PC
 [Follow these steps](http://emanual.robotis.com/docs/en/platform/turtlebot3/pc_setup/#pc-setup)
 
 **NOTE:** Change all syntax with `kinetic` to `melodic`.\
 **NOTE:** When you reach the step "6.1.3. Install Dependent ROS Packages" remember to install with `$ sudo apt-get install ros-melodic-catkin` and then source with `source /opt/ros/melodic/setup.bash`.
+
+## Setting up Visual Studio Code
+
+[Follow these steps](https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-18-04/) or get Visual Studio Code at [VSCode site](https://code.visualstudio.com/).
 
 # Setting up Gazebo for simulation
 [Follow these steps](http://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/#simulation)
