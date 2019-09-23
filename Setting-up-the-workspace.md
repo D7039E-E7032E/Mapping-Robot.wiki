@@ -12,7 +12,7 @@ This page contains details for setting up the necessary environment for the PC w
 
 1. [Follow these steps](https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-18-04/) or get Visual Studio Code at [VSCode site](https://code.visualstudio.com/).
 
-2. `sudo apt install git-all` to get git for Ubuntu.
+2. `sudo apt install git-all` to get git for Ubuntu and run `git --version` to make sure it was installed correctly.
 
 # Setting up Gazebo for simulation
 [Follow these steps](http://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/#simulation)
