@@ -14,7 +14,7 @@ This page contains details for setting up the necessary environment for the PC w
 
 2. `sudo apt install git-all` to get git for Ubuntu and run `git --version` to make sure it was installed correctly.
 
-3. Search for the extension `GitLens` and the extension `GitHub Pull Requests` in the extensions tab of VSCode.
+3. Search for the extension `GitLens` in the extensions tab of VSCode and install it.
 
 4. Press `Ctrl+Shift+P` to bring up the command palette and write `Git: Clone`. Paste the URL of the mapping robot repository.
 
