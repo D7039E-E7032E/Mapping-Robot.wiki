@@ -23,12 +23,12 @@ This page contains details for setting up the necessary environment for the PC w
 
 
 # Useful ROS commands
+
 `roslaunch PACKAGE_NAME PACKAGE_OPTION.launch` \
 => Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it. 
 
-
-`roscore` \
- =>
+`roscore` or `roslaunch` \
+ => Starts the ROS master
 
 `rosnode list` or `rostopic topic` \
 => List at active nodes or topics 
@@ -40,4 +40,4 @@ This page contains details for setting up the necessary environment for the PC w
 => Output the published data of that topic
 
 `rostopic pub /name_topic msg/MessageType "data:value"` \ 
-=> Sends a messege on a topic
+=> Sends a messege/common format on a topic
