@@ -36,7 +36,7 @@ This page contains details for setting up the necessary environment for the PC w
 `rosnode info /name_node` or `rostopic /name_topic` \
 =>  Detailed information from a node or a topic
 
-`rostopic echo /name_topic` \ 
+`rostopic echo /name_topic`            \ 
 => Output the published data of that topic
 
 `rostopic pub /name_topic msg/MessageType "data:value"` \ 
