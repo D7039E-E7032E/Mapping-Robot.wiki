@@ -39,5 +39,5 @@ This page contains details for setting up the necessary environment for the PC w
 `rostopic echo /name_topic`            \ \
 => Output the published data of that topic
 
-`rostopic pub /name_topic msg/MessageType "data:value"` \ 
+`rostopic pub /name_topic msg/MessageType "data:value"` \ \
 => Sends a messege/common format on a topic
