@@ -30,7 +30,7 @@ This page contains details for setting up the necessary environment for the PC w
 `roscore` \
  =>
 
-`rosnode list` or `rostopic topic`   \
+`rosnode list` or `rostopic topic` \
 => List at active nodes or topics 
 
 `rosnode info /name_node` or `rostopic /name_topic` \
