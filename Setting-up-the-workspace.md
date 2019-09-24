@@ -20,3 +20,11 @@ This page contains details for setting up the necessary environment for the PC w
 
 # Setting up Gazebo for simulation
 [Follow these steps](http://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/#simulation)
+
+
+# Useful ROS commands, etc..
+_roslaunch PACKAGE_NAME PACKAGE_OPTION.launch_ = Searches after a package name _PACKAGE_NAME_ with the file _PACKAGE_OPTION.launch_ and then executes/launches it. 
+
+_roscore_ = 
+
+
