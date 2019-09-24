@@ -23,7 +23,8 @@ This page contains details for setting up the necessary environment for the PC w
 
 
 # Useful ROS commands
-`roslaunch PACKAGE_NAME PACKAGE_OPTION.launch` = Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it. 
+`roslaunch PACKAGE_NAME PACKAGE_OPTION.launch` 
+=> Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it. 
 
 
 _roscore_ = 
