@@ -25,35 +25,35 @@ This page contains details for setting up the necessary environment for the PC w
 # Useful ROS commands
 
 Load the default workspace\
-`> source /opt/ros/melodic/setup.bash`\ 
+`> source /opt/ros/melodic/setup.bash` 
 
 Build the package `PACKAGE_NAME`\
 Remember [catkin](https://industrial-training-master.readthedocs.io/en/melodic/_source/session1/Create-Catkin-Workspace.html) is the ROS build system/workspace. It generates executables, libraries and interfaces.\
-`> catkin build PACKAGE_NAME` \  
+`> catkin build PACKAGE_NAME`  
 
 Use this often! Everytime building a new package we should update the enviroment\
-`> source devel/setup.bash`\
+`> source devel/setup.bash`
 
 Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it.\
-`roslaunch PACKAGE_NAME PACKAGE_OPTION.launch`\
+`roslaunch PACKAGE_NAME PACKAGE_OPTION.launch`
 
 Starts the ROS master, manages the communication between nodes\
-`> roscore` or `> roslaunch`\ 
+`> roscore` or `> roslaunch`
 
 Run a node from a package, executable program\
-`> rosrun PACKAGE_NAME NODE_NAME`\
+`> rosrun PACKAGE_NAME NODE_NAME`
 
 List active nodes or topics\
-`> rosnode list` or `> rostopic topic`\
+`> rosnode list` or `> rostopic topic`
 
 Detailed information from a node or a topic\
-`> rosnode info /name_node` or `> rostopic /name_topic`\ 
+`> rosnode info /name_node` or `> rostopic /name_topic`
 
 Output the published data of that topic\
-`> rostopic echo /name_topic`\
+`> rostopic echo /name_topic`
 
 Sends a messege/common format on a topic\
-`> rostopic pub /name_topic msg/MessageType "data:value"`\
+`> rostopic pub /name_topic msg/MessageType "data:value"`
 
 
 
