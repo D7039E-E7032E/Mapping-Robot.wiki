@@ -28,7 +28,7 @@ Load the default workspace\
 `> source /opt/ros/melodic/setup.bash`\ 
 
 Build the package `PACKAGE_NAME`\
-Remember [catkin](https://industrial-training-master.readthedocs.io/en/melodic/_source/session1/Create-Catkin-Workspace.html) is the ROS build system/workspace. It generates executables, libraries and interfaces.
+Remember [catkin](https://industrial-training-master.readthedocs.io/en/melodic/_source/session1/Create-Catkin-Workspace.html) is the ROS build system/workspace. It generates executables, libraries and interfaces.\
 `> catkin build PACKAGE_NAME` \  
 
 Use this often! Everytime building a new package we should update the enviroment\
