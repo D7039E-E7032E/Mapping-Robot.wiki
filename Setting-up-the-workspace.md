@@ -60,7 +60,7 @@ Output the published data of that topic\
 Sends a messege/common format on a topic\
 `> rostopic pub /name_topic msg/MessageType "data:value"`
 
-Symlink a new package for git repository to your catkin workspace\
+Symlink a new package from a cloned git repository to your catkin workspace\
 `> ln -s ~/git/ros_package/ ~/catkin_ws/src/`
 
 
