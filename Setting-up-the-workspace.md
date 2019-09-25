@@ -29,13 +29,13 @@ This page contains details for setting up the necessary environment for the PC w
 `roslaunch PACKAGE_NAME PACKAGE_OPTION.launch` \
 => Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it. 
 
-`roscore` or `roslaunch` \
+`roscore` or `roslaunch` \ \
  => Starts the ROS master
 
-`rosnode list` or `rostopic topic` \
+`rosnode list` or `rostopic topic` \ \
 => List at active nodes or topics 
 
-`rosnode info /name_node` or `rostopic /name_topic` \
+`rosnode info /name_node` or `rostopic /name_topic` \ \
 =>  Detailed information from a node or a topic
 
 `rostopic echo /name_topic` \ \
