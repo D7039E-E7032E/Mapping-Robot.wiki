@@ -23,39 +23,37 @@ This page contains details for setting up the necessary environment for the PC w
 
 
 # Useful ROS commands
-`> source /opt/ros/melodic/setup.bash` \ \
-=> Load the default workspace
 
-`> catkin build PACKAGE_NAME` \  
-=> Build the package `PACKAGE_NAME`\
+Load the default workspace\
+`> source /opt/ros/melodic/setup.bash`\ 
+
+Build the package `PACKAGE_NAME`\
 Remember [catkin](https://industrial-training-master.readthedocs.io/en/melodic/_source/session1/Create-Catkin-Workspace.html) is the ROS build system/workspace. It generates executables, libraries and interfaces.
+`> catkin build PACKAGE_NAME` \  
 
-`> source devel/setup.bash` \ \ 
-=> Use this often! Everytime building a new package we should update the enviroment
+Use this often! Everytime building a new package we should update the enviroment\
+`> source devel/setup.bash`\
 
-`roslaunch PACKAGE_NAME PACKAGE_OPTION.launch` \ \
-=> Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it. 
+Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it.\
+`roslaunch PACKAGE_NAME PACKAGE_OPTION.launch`\
 
-`> roscore` or  \ \
-`> roslaunch` \ \
- => Starts the ROS master, manages the communication between nodes
+Starts the ROS master, manages the communication between nodes\
+`> roscore` or `> roslaunch`\ 
 
-`> rosrun PACKAGE_NAME NODE_NAME` \ \
-=> Run a node from a package, executable program
+Run a node from a package, executable program\
+`> rosrun PACKAGE_NAME NODE_NAME`\
 
-`> rosnode list` or \ \
-`> rostopic topic` \ \
-=> List active nodes or topics 
+List active nodes or topics\
+`> rosnode list` or `> rostopic topic`\
 
-`> rosnode info /name_node` or \ \
-`> rostopic /name_topic` \ \
-=>  Detailed information from a node or a topic
+Detailed information from a node or a topic\
+`> rosnode info /name_node` or `> rostopic /name_topic`\ 
 
-`> rostopic echo /name_topic` \ \
-=> Output the published data of that topic
+Output the published data of that topic\
+`> rostopic echo /name_topic`\
 
-`> rostopic pub /name_topic msg/MessageType "data:value"` \ \
-=> Sends a messege/common format on a topic
+Sends a messege/common format on a topic\
+`> rostopic pub /name_topic msg/MessageType "data:value"`\
 
 
 
