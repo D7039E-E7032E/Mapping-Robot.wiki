@@ -35,6 +35,10 @@ Info about [Catkin Command Line Tools](https://catkin-tools.readthedocs.io/en/la
 _Use this often!_ Everytime building a new package we should update the enviroment\
 `> source devel/setup.bash`
 
+Clean the entire build and devel, useful if you are in trouble and want to rebuild from scratch. \\
+It will not remove anything from the src folder which is the folder you only want to work in. 
+`>catkin clean`
+
 Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it.\
 `roslaunch PACKAGE_NAME PACKAGE_OPTION.launch`
 
