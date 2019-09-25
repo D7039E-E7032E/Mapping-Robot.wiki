@@ -31,7 +31,7 @@ Build the package `PACKAGE_NAME`\
 Remember [catkin](https://industrial-training-master.readthedocs.io/en/melodic/_source/session1/Create-Catkin-Workspace.html) is the ROS build system/workspace. It generates executables, libraries and interfaces.\
 `> catkin build PACKAGE_NAME`  
 
-Use this often! Everytime building a new package we should update the enviroment\
+_Use this often!_ Everytime building a new package we should update the enviroment\
 `> source devel/setup.bash`
 
 Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it.\
