@@ -38,7 +38,7 @@ This page contains details for setting up the necessary environment for the PC w
 
 `rosnode list` or \ \
 `rostopic topic` \ \
-=> List at active nodes or topics 
+=> List active nodes or topics 
 
 `rosnode info /name_node` or \ \
 `rostopic /name_topic` \ \
