@@ -23,6 +23,8 @@ This page contains details for setting up the necessary environment for the PC w
 
 
 # Useful ROS commands
+`source /opt/ros/melodic/setup.bash` \ 
+=> Load the default workspace
 
 `roslaunch PACKAGE_NAME PACKAGE_OPTION.launch` \
 => Searches after a package name `PACKAGE_NAME` with the file `PACKAGE_OPTION.launch` and then executes/launches it. 
@@ -41,3 +43,6 @@ This page contains details for setting up the necessary environment for the PC w
 
 `rostopic pub /name_topic msg/MessageType "data:value"` \ \
 => Sends a messege/common format on a topic
+
+
+
