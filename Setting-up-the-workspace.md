@@ -26,7 +26,7 @@ This page contains details for setting up the necessary environment for the PC w
 `> source /opt/ros/melodic/setup.bash` \ \
 => Load the default workspace
 
-`> catkin build PACKAGE_NAME` \ \ 
+`> catkin build PACKAGE_NAME` \  
 => Build the package `PACKAGE_NAME`\
 Remember [catkin](https://industrial-training-master.readthedocs.io/en/melodic/_source/session1/Create-Catkin-Workspace.html) is the ROS build system/workspace. It generates executables, libraries and interfaces.
 
