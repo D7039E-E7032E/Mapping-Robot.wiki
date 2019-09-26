@@ -31,6 +31,7 @@ Build the package `PACKAGE_NAME`\
 Remember [catkin](https://industrial-training-master.readthedocs.io/en/melodic/_source/session1/Create-Catkin-Workspace.html) is the ROS build system/workspace. It generates executables, libraries and interfaces.\
 Info about [Catkin Command Line Tools](https://catkin-tools.readthedocs.io/en/latest/)\
 If it does not work make sure you've removed the build then use\
+HIGHLY recommend to switch from catkin_make to use catkin build. [information](https://catkin-tools.readthedocs.io/en/latest/migration.html)\
 `> sudo apt-get install ros-melodic-catkin python-catkin-tools` then\
 `> catkin build PACKAGE_NAME`  
 
