@@ -36,7 +36,7 @@ HIGHLY recommend to switch from catkin_make to use catkin build. [information](h
 `> catkin build PACKAGE_NAME`  
 
 Else might be okay to use\
-`> catkin_make_isolated PACKAGE_NAME`\
+`> catkin_make_isolated PACKAGE_NAME`
 
 _Use this often!_ Everytime building a new package we should update the enviroment\
 `> source devel/setup.bash`
