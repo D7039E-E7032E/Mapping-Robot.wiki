@@ -41,6 +41,9 @@ Else might be okay to use\
 _Use this often!_ Everytime building a new package we should update the enviroment\
 `> source devel/setup.bash`
 
+For Cartographer this one was used instead\
+`>source install_isolated/setup.bash`
+
 Clean the entire build and devel, useful if you are in trouble and want to rebuild from scratch
 It will not remove anything from the src folder which is the folder you only want to work in \
 `> catkin clean`
