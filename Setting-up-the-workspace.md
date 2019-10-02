@@ -72,4 +72,4 @@ Sends a messege/common format on a topic\
 Symlink a new package from a cloned git repository folder to your catkin workspace\
 `> ln -s ~/git/ros_package/ ~/catkin_ws/src/`
 
-
+## Creating your own bag?
