@@ -1,6 +1,7 @@
 One station is running a ssh server, all other communicating units are configured as clients.
 
 To install the ssh server do the following:
+
 `sudo apt-get install openssh-client`
 
 Both server and client needs to be installed on the server machine.
