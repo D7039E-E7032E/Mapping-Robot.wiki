@@ -3,6 +3,10 @@ To ssh onto the robot for dev purposes do the following:
 
 `ssh vision@130.240.65.209`
 
+If server is down, you need to restart ssh
+
+`sudo service ssh restart`
+
 ### For multiple robots
 
 One station is running a ssh server, all other communicating units are configured as clients.
