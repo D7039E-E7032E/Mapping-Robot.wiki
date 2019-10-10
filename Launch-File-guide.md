@@ -1,6 +1,8 @@
 \<launch>\
    \<node type="laser_scan_assembler" pkg="laser_assembler" name="my_assembler">\
    \<remap from="scan" to="laser_scan"/>\
+   \<param name="max_scans" type="int" value="400" />
+   \<param name="fixed_frame" type="string" value="iri_wam_link_base" />
  
 
 
@@ -21,10 +23,19 @@ What package used
 Naming the node
 `name="my_assembler"`\
 
+The `<remap/>` tag\
+Refers to the scan port
+`from="scan"`\
+To the choice of topic
+`to="laser_scan"`\
 
-
-
-
+The `<param/>` tag\
+Name of the parameter
+`name="max_scans"`\
+Type of parameter
+`type="int"`\
+Value of the parameter
+`value="400"`\
 
 
 
