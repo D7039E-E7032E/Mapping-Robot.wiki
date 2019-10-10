@@ -5,7 +5,7 @@
 &nbsp; &nbsp; &nbsp; &nbsp;    \<param name="fixed_frame" type="string" value="iri_wam_link_base" />\
 &nbsp; &nbsp;    \</node>\
 \
-&nbsp; &nbsp;    \<node type="laser2pc.py" pkg="laser_to_pcl" name="laser2pc"/>\
+&nbsp; &nbsp;    \<node type="laser2pc.py" pkg="laser_to_pcl" name="laser2pc"/>
 
 [source](https://www.youtube.com/watch?v=6O3QKhkg8zo)
 
