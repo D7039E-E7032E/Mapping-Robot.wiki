@@ -10,7 +10,7 @@
 [source](https://www.youtube.com/watch?v=6O3QKhkg8zo)
 
 The `<launch> </launch>` tag\
-Necessary to know it is a launch file\
+Necessary to know it is a launch file
 Above launches two nodes hence two node tags\
 
 The `<node> </node>` tag\
