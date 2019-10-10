@@ -1,9 +1,9 @@
-<launch>
-<node type="laser_scan_assembler" pkg="laser_assembler" name="my_assembler">
-<remap from="scan" to="laser_scan"/>
-<param name="max_scans" type="int" value="400" />
-<param name="fixed_frame" type="string" value="iri_wam_link_base" /> 
-</node>
+\<launch>\
+&nbsp;    \<node type="laser_scan_assembler" pkg="laser_assembler" name="my_assembler">\
+&nbsp;    \<remap from="scan" to="laser_scan"/>\
+&nbsp;    \<param name="max_scans" type="int" value="400" />\
+&nbsp;    \<param name="fixed_frame" type="string" value="iri_wam_link_base" />\
+&nbsp;    \</node>\
 
 
 The `<launch>` tag\
