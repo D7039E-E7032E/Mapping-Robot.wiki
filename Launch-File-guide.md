@@ -1,4 +1,3 @@
-
 <launch>
 <node type="laser_scan_assembler" pkg="laser_assembler" name="my_assembler">
 <remap from="scan" to="laser_scan"/>
