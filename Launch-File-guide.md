@@ -5,7 +5,7 @@
    \<param name="max_scans" type="int" value="400" />\
    \<param name="fixed_frame" type="string" value="iri_wam_link_base" />\
  
-
+<\pre>
 
    \</node>\
 
