@@ -72,4 +72,10 @@ Sends a messege/common format on a topic\
 Symlink a new package from a cloned git repository folder to your catkin workspace\
 `> ln -s ~/git/ros_package/ ~/catkin_ws/src/`
 
+Create your own package with dependencies\
+Suggest to also create your own launch folder in `name_of_package\launch`\
+And a launch file `name_of_launch.launch` \
+`catkin_create_pkg name_of_package <dependency1> <dependency2> ... `
+
+
 ## Creating, record and playback your own bag?
