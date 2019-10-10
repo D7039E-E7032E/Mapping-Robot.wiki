@@ -1,5 +1,5 @@
 <pre>
-\<launch>\
+ <launch>
    \<node type="laser_scan_assembler" pkg="laser_assembler" name="my_assembler">\
    \<remap from="scan" to="laser_scan"/>\
    \<param name="max_scans" type="int" value="400" />\
@@ -10,9 +10,6 @@
    \</node>\
 </pre>
 
-\
-\
-\
 The `<launch>` tag\
 Necessary to know it is a launch file\
 
