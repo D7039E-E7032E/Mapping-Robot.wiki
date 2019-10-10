@@ -19,13 +19,13 @@ The program type
 What package used
 `pkg="laser_assembler"`\
 Naming the node
-`name="my_assembler"`\
+`name="my_assembler"`
 
 The `<remap/>` tag\
 Refers to the scan port
 `from="scan"`\
 To the choice of topic
-`to="laser_scan"`\
+`to="laser_scan"`
 
 The `<param/>` tag\
 Name of the parameter
@@ -33,7 +33,7 @@ Name of the parameter
 Type of parameter
 `type="int"`\
 Value of the parameter
-`value="400"`\
+`value="400"`
 
 
 
