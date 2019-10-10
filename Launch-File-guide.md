@@ -11,7 +11,7 @@
 
 The `<launch> </launch>` tag\
 Necessary to know it is a launch file\
-Above launches two nodes hence two node tags \\
+Above launches two nodes hence two node tags \
 
 The `<node> </node>` tag\
 The program type
