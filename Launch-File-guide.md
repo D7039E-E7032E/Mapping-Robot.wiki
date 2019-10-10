@@ -10,13 +10,38 @@
 \
 \
 \
-Necessary launch tag\
-`<launch>` 
+The `<launch>` tag\
+Necessary to know it is a launch file\
 
-Information about the node\
+The `<node> </node>` tag\
 The program type
 `type="laser_scan_assembler"`\
 What package used
 `pkg="laser_assembler"`\
 Naming the node
 `name="my_assembler"`\
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
