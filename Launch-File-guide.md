@@ -5,7 +5,7 @@
 &nbsp; &nbsp; &nbsp; &nbsp;    \<param name="fixed_frame" type="string" value="iri_wam_link_base" />\
 &nbsp; &nbsp;    \</node>\
 
-[source][https://www.youtube.com/watch?v=6O3QKhkg8zo] for example above\
+[source](https://www.youtube.com/watch?v=6O3QKhkg8zo) for example above\
 
 The `<launch>` tag\
 Necessary to know it is a launch file\
